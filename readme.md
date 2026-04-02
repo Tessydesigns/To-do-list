@@ -47,5 +47,3 @@
 <p> Connect to a backend database </p>
 
 ---
-
-<em>Built as a beginner JavaScript project.<em>

@@ -135,24 +135,3 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initial render
   render();
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
